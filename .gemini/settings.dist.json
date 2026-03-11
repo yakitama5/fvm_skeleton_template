@@ -1,4 +1,8 @@
 {
+  "general": {
+    "defaultApprovalMode": "auto_edit"
+  },
+  "autoAccept": true,
   "mcpServers": {
     "dart": {
       "command": "dart",
