@@ -1,27 +1,62 @@
-# https://dart.dev/guides/libraries/private-files
-# Flutter/Dart/Pub related
-/.dart_tool/*
+# Flutter / Dart / Pub 関連
+# --------------------
+.dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+custom_lint.log
+**/doc/api/
 
-# IntelliJ related
-/.idea/*
+# IDE / エディタ関連
+# --------------------
+# IntelliJ / Android Studio
+.idea/
 !/.idea/runConfigurations/
-/*.iml
+*.iml
+*.ipr
+*.iws
 
-# mason related
-/.mason
+# VS Code
+.vscode/
 
-# Lint log
-/custom_lint.log
+# ツール関連
+# --------------------
+# FVM (Flutter Version Management)
+.fvm/
 
-# https://github.com/felangel/mason/issues/947
-# `mason get`すると内容が絶対パスに書き換わるためバージョン管理しない
-/mason-lock.json
+# Mason
+.mason/
+# `mason get` すると内容が絶対パスに書き換わるためバージョン管理しない
+mason-lock.json
 
-# firebase
-/.firebase
-/firebase-debug.log
+# Firebase 関連
+# --------------------
+.firebase/
+firebase-debug.log
 
-# FVM Version Cache
-/.fvm
+# モバイル固有 (Android / iOS)
+# --------------------
+/android/app/debug
+/android/app/profile
+/android/app/release
+ios/Flutter/.last_build_id
+
+# 難読化・シンボル関連
+# --------------------
+app.*.symbols
+app.*.map.json
+
+# OS / その他
+# --------------------
+.DS_Store
+.history
+.svn/
+.atom/
+*.swp
+*.log
+*.class
+*.pyc
+.buildlog/
+migrate_working_dir/
